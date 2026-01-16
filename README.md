@@ -3,27 +3,25 @@
 </p>
 
 ## About Me:
+**- Fullstack Developer**
 
-**- Fullstack intern at the Brazilian Federal Police.**
+**- Systems Analysis and Development Graduate**
 
-**- Studying Systems Analysis and Development**
-   
-**- Technical degree in Information Technology**
+**- Information Technology Technician**
 
 **Learn more about me on my portfolio!<br>**
 https://arthurrabelo.com.br/
 
 ## Currently Learning:
 
-### Front-end:
-   - **HTML**, **CSS**, **JavaScript**, **Tailwind**, **Styled-Components**, **Next.js**
+**Front-End:**
+   HTML, CSS, JavaScript, Tailwind, Styled-Components, Next.js
 
-### Back-end:
-   - **NestJS**, **Python**, **FastAPI**, **PostgreSQL**, **Prisma**, **Alembic**
+**Back-End:**
+   NestJS, Python, FastAPI, PostgreSQL, Prisma, Alembic
 
-### DevOps:
-
-   - **Docker**, **Podman**, **Nginx**, **Linux**, **Kubernetes**, **Docker Compose**
+**DevOps:**
+   Docker, Podman, Nginx, Linux, Kubernetes, Docker Compose
 
 ## **[Sprint Tracker](https://github.com/fabrica-bayarea/Sprint-Tracker)**
 
@@ -35,9 +33,12 @@ The project is containerized and orchestrated using **Docker**, **Docker Compose
 
 ## 🔎 Contact:
 
-**- [LinkedIn](https://www.linkedin.com/in/arthur-da-mata-rabelo-5663871b6)**
+**[LinkedIn](https://www.linkedin.com/in/arthur-da-mata-rabelo-5663871b6)**
 
-**- [WhatsApp](https://api.whatsapp.com/send?phone=5561995022477)**
+**[WhatsApp](https://api.whatsapp.com/send?phone=5561995022477)**
+
+**[Portfolio](https://arthurrabelo.com.br/)**
+
 <p align="center">
    <img src="https://capsule-render.vercel.app/api?type=waving&height=85&color=ffffff&section=footer">
 </p>
